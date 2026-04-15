@@ -1,0 +1,26 @@
+PROPRIETARY BINARY LICENSE
+
+Copyright 2026 Software Mansion S.A.
+
+The files distributed in this repository are the proprietary intellectual
+property of Software Mansion S.A. and are licensed solely for use in
+conjunction with the Argent package (@swmansion/argent).
+
+PERMITTED USE
+You may use these binaries solely as distributed components of the
+@swmansion/argent package, subject to the terms of that package's license.
+
+RESTRICTIONS
+You may NOT:
+  - Decompile, reverse engineer, or disassemble these binaries
+  - Redistribute these binaries outside the scope of the @swmansion/argent
+    package without explicit written permission from Software Mansion S.A.
+  - Use these binaries in any product or service not authorised by
+    Software Mansion S.A.
+
+DISCLAIMER
+THESE BINARIES ARE PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED. SOFTWARE MANSION S.A. SHALL NOT BE LIABLE FOR ANY DAMAGES
+ARISING FROM THE USE OF THESE BINARIES.
+
+For licensing enquiries contact: opensource@swmansion.com
